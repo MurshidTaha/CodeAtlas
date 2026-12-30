@@ -36,3 +36,9 @@ python -m http.server 8000
 Open http://localhost:8000. Tests cover chunk boundaries, reference line locations, folder filtering, lexical and fused ranking. The demo uses a synthetic example repository.
 
 Model: https://huggingface.co/Xenova/all-MiniLM-L6-v2 (Apache-2.0 upstream MiniLM).
+
+## Live application
+
+https://codeatlas-tau-nine.vercel.app/
+
+Chrome production test: quantized MiniLM indexed the five-file sample (12 chunks), retrieved retry_transient first for a natural-language query, verified symbol references, imported a separate two-file folder and found the inventory function. Desktop and 390px viewport passed.
